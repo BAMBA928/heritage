@@ -1,13 +1,13 @@
 <?php
-
+namespace Src\Core;
 abstract class AbstractEntity
 {
     protected int $id;
-    protected DateTime $date_creation;
+    protected \DateTime $date_creation;
 
     public function __construct(
         int $id,
-        DateTime $date_creation
+        \DateTime $date_creation
     ) {
         $this->id = $id;
         $this->date_creation = $date_creation;
@@ -23,12 +23,12 @@ abstract class AbstractEntity
         $this->id = $id;
     }
 
-    public function getDateCreation(): DateTime
+    public function getDateCreation(): \DateTime
     {
         return $this->date_creation;
     }
 
-    public function setDateCreation(DateTime $date_creation): void
+    public function setDateCreation(\DateTime $date_creation): void
     {
         $this->date_creation = $date_creation;
     }
