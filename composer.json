@@ -1,0 +1,20 @@
+{
+    "name": "bamba/src",
+    "autoload": {
+        "psr-4": {
+            "App\\Core\\": "src/Core",
+            "App\\http\\": "src/Controller",
+            "App\\Models\\": "src/Repository",
+            "App\\service\\": "src/Service",
+            "App\\Entity\\": "src/Entity"
+        }
+    },
+    "authors": [
+        {
+            "name": "BAMBA928",
+            "email": "bambapartou42@gmail.com"
+        }
+    ],
+    "require": {}
+}
+
